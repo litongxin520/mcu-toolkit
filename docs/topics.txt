@@ -1,0 +1,13 @@
+# Suggested GitHub topics (Settings -> General -> Topics), one per line:
+microcontroller
+8051
+stc89c52
+stm32
+embedded
+code-generator
+keil
+uart
+ds18b20
+python
+cli
+embedded-systems

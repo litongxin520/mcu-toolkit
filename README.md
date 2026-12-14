@@ -1,5 +1,12 @@
 # mcu-toolkit 单片机开发工具箱
 
+[中文](README.md) | [English](README.en.md)
+
+[![CI](https://github.com/litongxin520/mcu-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/litongxin520/mcu-toolkit/actions/workflows/ci.yml) [![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/litongxin520/mcu-toolkit?style=social)](https://github.com/litongxin520/mcu-toolkit/stargazers)
+
+![mcu-toolkit CLI demo](docs/demo.png)
+
+
 面向 51（STC89C52 等）与 STM32（F103 等）学习的 Python CLI + C 代码库：一条命令生成外设驱动代码、算定时器/波特率参数、编解码串口协议帧、检查引脚冲突。零第三方依赖，Python ≥ 3.9。
 
 ## 功能

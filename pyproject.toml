@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcu-toolkit"
+version = "1.0.0"
+description = "单片机开发工具箱: 51/STM32 驱动代码生成、参数计算、串口协议、引脚冲突检查"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+mcu-toolkit = "mcu_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mcu_toolkit*"]
